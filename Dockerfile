@@ -10,6 +10,5 @@ RUN pip install --no-cache-dir --upgrade pip \
 # Phoenix UI and OTLP (default ports)
 EXPOSE 6006 4317 4318
 
-# Start Phoenix server listening on all interfaces
-CMD ["phoenix", "serve", "--host", "0.0.0.0"]
-
+# Start Phoenix server
+CMD ["phoenix", "serve"]

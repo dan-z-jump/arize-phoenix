@@ -34,7 +34,7 @@ install: venv
 	. .venv/bin/activate && pip install arize-phoenix
 
 serve:
-	. .venv/bin/activate && phoenix serve --host 0.0.0.0
+	. .venv/bin/activate && phoenix serve
 
 clean:
 	rm -rf .venv workspace __pycache__
